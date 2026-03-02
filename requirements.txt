@@ -1,0 +1,36 @@
+# ============================================================
+# Frame Interpolation Project — Requirements
+# Python 3.10+  |  CUDA 11.8+ recommended
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# --- Core ---
+numpy>=1.24
+scipy>=1.10
+pillow>=10.0
+opencv-python-headless>=4.8
+
+# --- Deep Learning ---
+torch>=2.1
+torchvision>=0.16
+# Install torch with CUDA: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# --- Optical Flow (RAFT) ---
+# RAFT is included via torchvision.models.optical_flow
+# No extra package needed beyond torchvision>=0.16
+
+# --- Perceptual Metrics ---
+lpips>=0.1.4
+
+# --- Notebook & Viz ---
+jupyter>=1.0
+notebook>=7.0
+ipykernel>=6.0
+matplotlib>=3.7
+seaborn>=0.12
+tqdm>=4.65
+ipywidgets>=8.0
+
+# --- Data & Utilities ---
+pandas>=2.0
+PyYAML>=6.0
