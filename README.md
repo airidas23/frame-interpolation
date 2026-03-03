@@ -8,7 +8,7 @@
 
 ## 🏗️ Architecture Overview
 
-![Architecture Overview](assets/architecture_overview.png)
+![Architecture Overview](architecture_overview.png)
 
 ### Two-Stage Pipeline
 | Stage | Module | Purpose |
