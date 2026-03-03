@@ -1,0 +1,5 @@
+Method,PSNR (dB),SSIM,LPIPS↓,Runtime(ms)
+Frame Blending (baseline),26.10 ± 4.73,0.7816 ± 0.1590,0.0913,0.2
+Flow + Warp (RAFT),14.80 ± 5.40,0.4680 ± 0.2043,0.4672,2.8
++ RefinementUNet (NB03),15.73 ± 3.25,0.5148 ± 0.1319,0.7226,103.7
++ Generative Refiner (NB04),17.02 ± 4.19,0.5608 ± 0.1525,0.4938,102.1

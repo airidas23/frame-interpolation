@@ -30,6 +30,7 @@ matplotlib>=3.7
 seaborn>=0.12
 tqdm>=4.65
 ipywidgets>=8.0
+jupyterlab-widgets>=3.0   # required for tqdm.notebook / IProgress in JupyterLab
 
 # --- Data & Utilities ---
 pandas>=2.0
