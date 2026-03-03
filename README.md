@@ -8,22 +8,7 @@
 
 ## 🏗️ Architecture Overview
 
-```
-        Iₜ ──────────────────────────────────────────────────────┐
-         │                                                         │
-         │  ┌──────────┐   Fₜ→ₜ₊₁    ┌──────────┐               │
-         └─►│          │─────────────►│  Bilinear │──► Wf         │
-            │   RAFT   │              │  Warping  │               ▼
-         ┌─►│  (flow)  │─────────────►│           │──► Wb  ┌────────────┐
-         │  └──────────┘   Fₜ₊₁→ₜ   └──────────┘         │            │
-        Iₜ₊₁                              │ occ_mask ─────►│ Refinement │──► Î(t+α)
-                                           │                │   U-Net    │
-                                           └────────────────│            │
-                                                            └────────────┘
-                                                              ▲
-                                                   Perceptual + SSIM + L1 Loss
-                                                   (+ GAN adversarial, NB04)
-```
+![Architecture Overview](assets/architecture_overview.png)
 
 ### Two-Stage Pipeline
 | Stage | Module | Purpose |
